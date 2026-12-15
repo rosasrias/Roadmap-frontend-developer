@@ -60,6 +60,7 @@ En 12 semanas, vamos a hacer:
 ### Semana 8 - 9: Consumo de APIs + Hooks custom 
 **Objetivo**: trabajar con APIs externas y estructurar bien los datos.
 - `fetch`, `async/await`, manejo de errores.
+- Práctica opcional: [precisión de números e identificadores en JSON](https://bestjson.com/learn/json-large-numbers) (guía gratuita de BestJSON); comparar un identificador grande como número y como cadena.
 - Creación de hooks perzonalizados (`useFetch`, etc).
 - Skeleton loaders, spinners, estados de carga.
 
